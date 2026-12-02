@@ -218,7 +218,7 @@
 - [ferreum/mpv-skipsilence](https://github.com/ferreum/mpv-skipsilence) - Increase playback speed during silence - a revolution in attention-deficit induction technology.
 - [stax76/awesome-mpv](https://github.com/stax76/awesome-mpv) - A curated list of awesome mpv resources.
 - [Frestein/russian-layout.mpv](https://github.com/Frestein/russian-layout.mpv) - [mirror] Russian layout bindings for mpv
-- [Frestein/recent.mpv](https://github.com/Frestein/recent.mpv) - [mirror] Recently played files menu
+- [Frestein/recent.mpv](https://github.com/Frestein/recent.mpv) - [mirror] ⏮️ Enhanced recently played files menu
 - [Frestein/reload.mpv](https://github.com/Frestein/reload.mpv) - Automatic reloading of slow/stuck video streams
 
 <a name="neovim"></a>
@@ -267,6 +267,8 @@
 - [dmtrKovalenko/fff](https://github.com/dmtrKovalenko/fff) - The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS
 - [nvim-mini/mini.hipatterns](https://github.com/nvim-mini/mini.hipatterns) - Highlight patterns in text. Part of 'mini.nvim' library. 
 - [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) - Nvim Treesitter configurations and abstraction layer
+- [Frestein/seasonal-headers.nvim](https://github.com/Frestein/seasonal-headers.nvim) - [mirror] 🌲 Thematical headers for your dashboard!
+- [mikavilpas/yazi.nvim](https://github.com/mikavilpas/yazi.nvim) - A Neovim Plugin for the yazi terminal file manager
 
 <a name="tools"></a>
 
