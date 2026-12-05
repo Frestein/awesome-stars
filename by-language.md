@@ -167,6 +167,7 @@
 
 ## Emacs Lisp 
 
+- [harrison-p-l/chezmoi.el](https://github.com/harrison-p-l/chezmoi.el) - An emacs package for interacting with chezmoi.
 - [Frestein/zox.el](https://github.com/Frestein/zox.el) - [mirror] 🧭 Zoxide for Emacs
 - [xenodium/agent-shell](https://github.com/xenodium/agent-shell) - Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.
 - [xenodium/emacs-skills](https://github.com/xenodium/emacs-skills) - Emacs skills for coding agents
@@ -531,7 +532,6 @@
 - [python/cpython](https://github.com/python/cpython) - The Python programming language
 - [GAM-team/got-your-back](https://github.com/GAM-team/got-your-back) - Got Your Back (GYB) is a command line tool for backing up your Gmail messages to your computer using Gmail's API over HTTPS.
 - [Frestein/gaze-stars](https://github.com/Frestein/gaze-stars) - 🌟 Generate Awesome List from GitHub starred lists!
-- [maguowei/starred](https://github.com/maguowei/starred) - Create and maintain your own Awesome-style list from GitHub stars!
 - [hydrusnetwork/hydrus](https://github.com/hydrusnetwork/hydrus) - A personal booru-style media tagger that can import files and tags from your hard drive and popular websites. Content can be shared with other users via user-run servers.
 - [markhedleyjones/dmenu-extended](https://github.com/markhedleyjones/dmenu-extended) - An extension to dmenu for quickly opening files and folders.
 - [libratbag/piper](https://github.com/libratbag/piper) - GTK application to configure gaming devices
