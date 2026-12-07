@@ -134,6 +134,7 @@
 - [video](#video)
 - [vim](#vim)
 - [visual-studio-code](#visual-studio-code)
+- [visualization](#visualization)
 - [vscode](#vscode)
 - [vue](#vue)
 - [web](#web)
@@ -152,6 +153,7 @@
 
 ## ai-agents 
 
+- [smyrgeorge/agent-ui](https://github.com/smyrgeorge/agent-ui) - A canvas where coding agents show their work, in Emacs.
 - [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin.
 - [atuinsh/atuin](https://github.com/atuinsh/atuin) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
 
@@ -449,6 +451,8 @@
 
 ## emacs 
 
+- [cbowdon/daemons.el](https://github.com/cbowdon/daemons.el) - An Emacs UI for managing init system services
+- [smyrgeorge/agent-ui](https://github.com/smyrgeorge/agent-ui) - A canvas where coding agents show their work, in Emacs.
 - [Frestein/zox.el](https://github.com/Frestein/zox.el) - [mirror] 🧭 Zoxide for Emacs
 - [Frestein/emacs-skills](https://github.com/Frestein/emacs-skills) - Emacs skills for coding agents
 - [xenodium/agent-shell](https://github.com/xenodium/agent-shell) - Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.
@@ -739,6 +743,7 @@
 
 ## llm 
 
+- [smyrgeorge/agent-ui](https://github.com/smyrgeorge/agent-ui) - A canvas where coding agents show their work, in Emacs.
 - [lambda-symbolics/autolith](https://github.com/lambda-symbolics/autolith) - Autolith is a self-modifiable general purpose Lisp AI agent
 - [xenodium/agent-shell](https://github.com/xenodium/agent-shell) - Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.
 
@@ -819,6 +824,7 @@
 
 ## mcp 
 
+- [smyrgeorge/agent-ui](https://github.com/smyrgeorge/agent-ui) - A canvas where coding agents show their work, in Emacs.
 - [lambda-symbolics/autolith](https://github.com/lambda-symbolics/autolith) - Autolith is a self-modifiable general purpose Lisp AI agent
 - [atuinsh/atuin](https://github.com/atuinsh/atuin) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
 
@@ -920,6 +926,8 @@
 
 ## others 
 
+- [latiagertrutis/dirvish](https://github.com/latiagertrutis/dirvish) - A polished Dired with batteries included.
+- [SebastianMeisel/journalctl-mode](https://github.com/SebastianMeisel/journalctl-mode) - Major mode to view journalctl's output in Emacs
 - [harrison-p-l/chezmoi.el](https://github.com/harrison-p-l/chezmoi.el) - An emacs package for interacting with chezmoi.
 - [gfhdhytghd/HyprCapture](https://github.com/gfhdhytghd/HyprCapture) - The best screenshot tool for Hyprland
 - [omacom/omasnap](https://github.com/omacom/omasnap) - Native Wayland screenshot and annotation editor for Omarchy and Hyprland
@@ -1401,6 +1409,10 @@
 ## visual-studio-code 
 
 - [JFryy/systemd-lsp](https://github.com/JFryy/systemd-lsp) - language server for systemd unit files - embedded documentation + complete LSP implementation in rust.
+
+## visualization 
+
+- [smyrgeorge/agent-ui](https://github.com/smyrgeorge/agent-ui) - A canvas where coding agents show their work, in Emacs.
 
 ## vscode 
 
