@@ -192,6 +192,9 @@
 - [Frestein/emacs-skills](https://github.com/Frestein/emacs-skills) - Emacs skills for coding agents
 - [Frestein/zox.el](https://github.com/Frestein/zox.el) - [mirror] 🧭 Zoxide for Emacs
 - [harrison-p-l/chezmoi.el](https://github.com/harrison-p-l/chezmoi.el) - An emacs package for interacting with chezmoi.
+- [cbowdon/daemons.el](https://github.com/cbowdon/daemons.el) - An Emacs UI for managing init system services 
+- [SebastianMeisel/journalctl-mode](https://github.com/SebastianMeisel/journalctl-mode) - Major mode to view journalctl's output in Emacs
+- [latiagertrutis/dirvish](https://github.com/latiagertrutis/dirvish) - A polished Dired with batteries included.
 
 <a name="inbox"></a>
 
@@ -205,6 +208,7 @@
 - [omacom/omasnap](https://github.com/omacom/omasnap) - Native Wayland screenshot and annotation editor for Omarchy and Hyprland
 - [gfhdhytghd/HyprCapture](https://github.com/gfhdhytghd/HyprCapture) - The best screenshot tool for Hyprland
 - [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.
+- [smyrgeorge/agent-ui](https://github.com/smyrgeorge/agent-ui) - A canvas where coding agents show their work, in Emacs.
 
 <a name="mpv"></a>
 
