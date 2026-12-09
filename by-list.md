@@ -210,6 +210,7 @@
 - [gfhdhytghd/HyprCapture](https://github.com/gfhdhytghd/HyprCapture) - The best screenshot tool for Hyprland
 - [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.
 - [smyrgeorge/agent-ui](https://github.com/smyrgeorge/agent-ui) - A canvas where coding agents show their work, in Emacs.
+- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 
 <a name="mpv"></a>
 
