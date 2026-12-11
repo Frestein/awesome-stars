@@ -113,10 +113,6 @@
 
 ## C++ 
 
-- [noctalia-dev/luciole](https://github.com/noctalia-dev/luciole) - A smooth, native Wayland file manager. Fast previews, tabs, split view and Miller columns.
-- [gfhdhytghd/HyprCapture](https://github.com/gfhdhytghd/HyprCapture) - The best screenshot tool for Hyprland
-- [omacom/omasnap](https://github.com/omacom/omasnap) - Native Wayland screenshot and annotation editor for Omarchy and Hyprland
-- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) - LLM inference in C/C++
 - [hyprwm/hyprlock](https://github.com/hyprwm/hyprlock) - Hyprland's GPU-accelerated screen locking utility
 - [Alexays/Waybar](https://github.com/Alexays/Waybar) - Highly customizable Wayland bar for Sway and Wlroots based compositors. :v: :tada:
 - [brndnmtthws/conky](https://github.com/brndnmtthws/conky) - Light-weight system monitor for X, Wayland, and other things, too
@@ -169,7 +165,6 @@
 - [latiagertrutis/dirvish](https://github.com/latiagertrutis/dirvish) - A polished Dired with batteries included.
 - [SebastianMeisel/journalctl-mode](https://github.com/SebastianMeisel/journalctl-mode) - Major mode to view journalctl's output in Emacs
 - [cbowdon/daemons.el](https://github.com/cbowdon/daemons.el) - An Emacs UI for managing init system services
-- [smyrgeorge/agent-ui](https://github.com/smyrgeorge/agent-ui) - A canvas where coding agents show their work, in Emacs.
 - [harrison-p-l/chezmoi.el](https://github.com/harrison-p-l/chezmoi.el) - An emacs package for interacting with chezmoi.
 - [Frestein/zox.el](https://github.com/Frestein/zox.el) - [mirror] 🧭 Zoxide for Emacs
 - [xenodium/agent-shell](https://github.com/xenodium/agent-shell) - Brings your favorite AI agents to Emacs, keeping you at home: familiar buffers and bindings, no terminal emulation. Powered by ACP.
@@ -420,7 +415,7 @@
 - [Frestein/seasonal-headers.nvim](https://github.com/Frestein/seasonal-headers.nvim) - [mirror] 🌲 Thematical headers for your dashboard!
 - [Frestein/mediainfo.yazi](https://github.com/Frestein/mediainfo.yazi) - Preview media files
 - [Frestein/restore.yazi](https://github.com/Frestein/restore.yazi) - Undo/Recover trashed files/folders
-- [Frestein/save-clipboard-to-file.yazi](https://github.com/Frestein/save-clipboard-to-file.yazi) - Paste clipboard content to file
+- [Frestein/save-clipboard-to-file.yazi](https://github.com/Frestein/save-clipboard-to-file.yazi) - 📋 Paste clipboard content to file
 - [Frestein/reload.mpv](https://github.com/Frestein/reload.mpv) - Automatic reloading of slow/stuck video streams
 - [Frestein/recent.mpv](https://github.com/Frestein/recent.mpv) - [mirror] ⏮️ Enhanced recently played files menu
 - [llanosrocas/githead.yazi](https://github.com/llanosrocas/githead.yazi) - Git status header for yazi inspired by powerlevel10k
@@ -569,10 +564,7 @@
 
 ## Rust 
 
-- [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 - [j178/prek](https://github.com/j178/prek) - ⚡ A fast Git hook manager written in Rust, designed as a drop-in alternative to pre-commit, reimagined.
-- [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) - A self-improving RLM agent for coding workflows and long-running autonomous tasks.
-- [warpdotdev/warp](https://github.com/warpdotdev/warp) - Warp is an agentic development environment, born out of the terminal.
 - [tldr-pages/tlrc](https://github.com/tldr-pages/tlrc) - Official tldr client written in Rust.
 - [tuigreet/tuigreet](https://github.com/tuigreet/tuigreet) - Stylish graphical console greeter for greetd, built with Ratatui
 - [dandavison/delta](https://github.com/dandavison/delta) - A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
@@ -657,7 +649,6 @@
 
 ## TypeScript 
 
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin.
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
 - [org-roam/org-roam-ui](https://github.com/org-roam/org-roam-ui) - A graphical frontend for exploring your org-roam Zettelkasten
 - [AdguardTeam/PopupBlocker](https://github.com/AdguardTeam/PopupBlocker) - Popup blocking userscript
