@@ -431,6 +431,7 @@
 
 ## emacs 
 
+- [cypl0x/vellumory](https://github.com/cypl0x/vellumory) - A PDF reader for Emacs: continuous scrolling, fast incremental rendering with MuPDF, a reading mode, PDF/A and PDF/UA validation, OCR and reversible edits
 - [Wilfred/emacs-refactor](https://github.com/Wilfred/emacs-refactor) - language-specific refactoring in Emacs
 - [cbowdon/daemons.el](https://github.com/cbowdon/daemons.el) - An Emacs UI for managing init system services
 - [Frestein/zox.el](https://github.com/Frestein/zox.el) - [mirror] 🧭 Zoxide for Emacs
