@@ -217,6 +217,7 @@
 - [digitaltrails/ddcutil-service](https://github.com/digitaltrails/ddcutil-service) - A Dbus ddcutil server for control of DDC Monitors/VDUs
 - [digitaltrails/vdu_controls](https://github.com/digitaltrails/vdu_controls) - VDU controls - a control panel for monitor brightness/contrast/...
 - [akitaonrails/ai-usagebar](https://github.com/akitaonrails/ai-usagebar) - Rust-based waybar widget to monitor status of Claude, GPT, GLM, OpenRouter plans/credits - inspired by claudebar/codexbar
+- [cypl0x/vellumory](https://github.com/cypl0x/vellumory) - A PDF reader for Emacs: continuous scrolling, fast incremental rendering with MuPDF, a reading mode, PDF/A and PDF/UA validation, OCR and reversible edits
 
 <a name="mpv"></a>
 
