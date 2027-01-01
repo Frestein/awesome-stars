@@ -8,6 +8,7 @@
 - [Adblock Filter List](#adblock-filter-list)
 - [Assembly](#assembly)
 - [C](#c)
+- [C#](#c#)
 - [C++](#c++)
 - [CSS](#css)
 - [Dart](#dart)
@@ -36,6 +37,7 @@
 - [Scala](#scala)
 - [Scheme](#scheme)
 - [Shell](#shell)
+- [Text](#text)
 - [TypeScript](#typescript)
 - [Typst](#typst)
 - [Vala](#vala)
@@ -108,6 +110,10 @@
 - [mpv-player/mpv](https://github.com/mpv-player/mpv) - 🎥 Command line media player
 - [torvalds/linux](https://github.com/torvalds/linux) - Linux kernel source tree
 
+## C# # 
+
+- [laurence-myers/FuriousTare](https://github.com/laurence-myers/FuriousTare) - Unofficial Disco Elysium patch
+
 ## C++ 
 
 - [hyprwm/hyprlock](https://github.com/hyprwm/hyprlock) - Hyprland's GPU-accelerated screen locking utility
@@ -151,6 +157,7 @@
 
 ## Emacs Lisp 
 
+- [kn66/rounded-ui](https://github.com/kn66/rounded-ui) - 
 - [tohammer/window-mouse-resize.el](https://github.com/tohammer/window-mouse-resize.el) - Resize Emacs windows by modifier-dragging anywhere inside them, not only on the divider
 - [cypl0x/vellumory](https://github.com/cypl0x/vellumory) - A PDF reader for Emacs: continuous scrolling, fast incremental rendering with MuPDF, a reading mode, PDF/A and PDF/UA validation, OCR and reversible edits
 - [aatmunbaxi/elff](https://github.com/aatmunbaxi/elff) - ffmpeg client in emacs
@@ -503,6 +510,7 @@
 
 ## Python 
 
+- [ChrisDKN/Amethyst-Mod-Manager](https://github.com/ChrisDKN/Amethyst-Mod-Manager) - A Linux native mod manager for a variety of games
 - [digitaltrails/vdu_controls](https://github.com/digitaltrails/vdu_controls) - VDU controls - a control panel for monitor brightness/contrast/...
 - [Matoking/protontricks](https://github.com/Matoking/protontricks) - A wrapper that does winetricks things for Proton enabled games, requires Winetricks.
 - [fsfe/reuse-tool](https://github.com/fsfe/reuse-tool) - This is a mirror of https://codeberg.org/fsfe/reuse-tool
@@ -644,6 +652,10 @@
 - [hyprwm/contrib](https://github.com/hyprwm/contrib) - Community scripts and utilities for Hypr projects
 - [Vladimir-csp/xdg-terminal-exec](https://github.com/Vladimir-csp/xdg-terminal-exec) - Proposal for XDG Default Terminal Execution Specification and shell-based reference implementation.
 - [Winetricks/winetricks](https://github.com/Winetricks/winetricks) - Winetricks is an easy way to work around problems in Wine
+
+## Text 
+
+- [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists) - DNS-Blocklists: For a better internet - keep the internet clean!
 
 ## TypeScript 
 
