@@ -219,6 +219,8 @@
 - [akitaonrails/ai-usagebar](https://github.com/akitaonrails/ai-usagebar) - Rust-based waybar widget to monitor status of Claude, GPT, GLM, OpenRouter plans/credits - inspired by claudebar/codexbar
 - [cypl0x/vellumory](https://github.com/cypl0x/vellumory) - A PDF reader for Emacs: continuous scrolling, fast incremental rendering with MuPDF, a reading mode, PDF/A and PDF/UA validation, OCR and reversible edits
 - [tohammer/window-mouse-resize.el](https://github.com/tohammer/window-mouse-resize.el) - Resize Emacs windows by modifier-dragging anywhere inside them, not only on the divider
+- [laurence-myers/FuriousTare](https://github.com/laurence-myers/FuriousTare) - Unofficial Disco Elysium patch
+- [kn66/rounded-ui](https://github.com/kn66/rounded-ui) - 
 
 <a name="mpv"></a>
 
@@ -445,6 +447,7 @@
 - [fsfe/reuse-tool](https://github.com/fsfe/reuse-tool) - This is a mirror of https://codeberg.org/fsfe/reuse-tool
 - [SagerNet/sing-box](https://github.com/SagerNet/sing-box) - The universal proxy platform
 - [simonthum/git-sync](https://github.com/simonthum/git-sync) - Safe and simple one-script git synchronization
+- [ChrisDKN/Amethyst-Mod-Manager](https://github.com/ChrisDKN/Amethyst-Mod-Manager) - A Linux native mod manager for a variety of games
 
 <a name="yazi"></a>
 
